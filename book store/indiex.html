@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Books Hub | Premium Book Store</title>
+
+    <!-- google fonts -->
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Poppins:wght@300;400;500;600&display=swap"
+        rel="stylesheet">
+
+    <!-- fontAwesome icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- swiper CSS -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@10/swiper-bundle.min.css" />
+
+    <!-- AOS animation CSS -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css" />
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- custom cursor -->
+    <div class="cursor"></div>
+    <div class="cursor-follower"></div>
+
+    <!-- preloader -->
+    <div class="preloader">
+        <div class="loader-text">BOOK'S HUB</div>
+    </div>
+
+    <!-- scroll bar -->
+    <div class="scroll-progress"></div>
+
+    <!-- navbar -->
+    <nav class="navbar">
+        <div class="logo">
+            <a href="#">Books Hub.</a>
+        </div>
+        <ul class="nav-links">
+            <li><a href="#home" class="nav-link">Home</a></li>
+            <li><a href="#showcase" class="nav-link">Showcase</a></li>
+            <li><a href="#about" class="nav-link">About Us</a></li>
+            <li><a href="#services" class="nav-link">Services</a></li>
+            <li><a href="#experience" class="nav-link">Experience</a></li>
+            <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+        <div class="nav-actions">
+            <i class="fa-solid fa-magnifying-glass hover-glow"></i>
+            <i class="fa-solid fa-cart-shopping hover-glow"></i>
+            <div class="hamburger">
+                <div class="line"></div>
+                <div class="line"></div>
+                <div class="line"></div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- home / hero section -->
+    <section id="home" class="hero">
+        <!-- Video -->
+        <div class="video-container">
+    
+            <video autoplay muted loop playsinline class="bg-video">
+                <source src="./grahamchristoph_pindown.io_1779007373.mp4" type="video/mp4">
+            </video>
+            <div class="video-overlay"></div>
+        </div>
+
+        <!-- floating particles -->
+        <div class="particles" id="particles"></div>
+
+        <div class="hero-content">
+            <h1 data-aos="fade-up" data-aos-duration="1200">Discover the Art <br> of <span class="typing-text"></span>
+            </h1>
+            <p data-aos="fade-up" data-aos-delay="200" data-aos-duration="1200">Immerse yourself in a world of luxury
+                reading. Explore curated collections of timeless literature and modern masterpieces.</p>
+            <div class="hero-btns" data-aos="fade-up" data-aos-delay="400" data-aos-duration="1200">
+                <a href="#showcase" class="btn btn-primary">Explore Collection</a>
+                <a href="#about" class="btn btn-secondary">Our Story</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- book showcase  -->
+    <section id="showcase" class="showcase section-padding">
+        <div class="section-title" data-aos="fade-up">
+            <h2>Curated Masterpieces</h2>
+            <p>Swipe to explore our premium selection</p>
+        </div>
+
+        <div class="swiper book-slider" data-aos="fade-in" data-aos-delay="200">
+            <div class="swiper-wrapper">
+                <!-- card 1 -->
+                <div class="swiper-slide">
+                    <div class="book-card glass">
+                        <div class="book-3d">
+                            <img src="./onceyouremine.jpg" alt="Book">
+                        </div>
+                        <div class="book-info">
+                            <div class="stars">
+                                <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i
+                                    class="fas fa-star"></i><i class="fas fa-star-half-alt"></i>
+                            </div>
+                            <h3>Once You're Mine</h3>
+                            <p class="author">Morgan Bridges</p>
+                            <div class="book-action">
+                                <span class="price">$24.99</span>
+                                <button class="btn-buy">Buy Now</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- card 2 -->
+                <div class="swiper-slide">
+                    <div class="book-card glass">
+                        <div class="book-3d">
+                            <img src="./power full.jpg" alt="Book">
+                        </div>
+                        <div class="book-info">
+                            <div class="stars">
+                                <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i
+                                    class="fas fa-star"></i><i class="fas fa-star"></i>
+                            </div>
+                            <h3>A Powerfull Story</h3>
+                            <p class="author">Louren Roberts</p>
+                            <div class="book-action">
+                                <span class="price">$32.00</span>
+                                <button class="btn-buy">Buy Now</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- card 3 -->
+                <div class="swiper-slide">
+                    <div class="book-card glass">
+                        <div class="book-3d">
+                            <img src="./pwerless.jpg" alt="Book">
+                        </div>
+                        <div class="book-info">
+                            <div class="stars">
+                                <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i
+                                    class="fas fa-star"></i><i class="far fa-star"></i>
+                            </div>
+                            <h3>Powerless</h3>
+                            <p class="author">Louren Roberts</p>
+                            <div class="book-action">
+                                <span class="price">$19.50</span>
+                                <button class="btn-buy">Buy Now</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- Book Card 4 -->
+                <div class="swiper-slide">
+                    <div class="book-card glass">
+                        <div class="book-3d">
+                            <img src="./you'reoverthinkingit.jpg" alt="Book">
+                        </div>
+                        <div class="book-info">
+                            <div class="stars">
+                                <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i
+                                    class="fas fa-star"></i><i class="fas fa-star"></i>
+                            </div>
+                            <h3>You're Over Thinking It</h3>
+                            <p class="author">Sabrina Alixes</p>
+                            <div class="book-action">
+                                <span class="price">$28.99</span>
+                                <button class="btn-buy">Buy Now</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!-- Pagination -->
+            <div class="swiper-pagination"></div>
+        </div>
+    </section>
+
+    <!-- about us -->
+    <section id="about" class="about section-padding">
+        <div class="about-container">
+            <div class="about-img" data-aos="fade-right">
+                <img src="https://images.unsplash.com/photo-1481627834876-b7833e8f5570?q=80&w=800&auto=format&fit=crop"
+                    alt="Library">
+                <div class="img-overlay glass">
+                    <h4>Est. 1998</h4>
+                </div>
+            </div>
+            <div class="about-content" data-aos="fade-left">
+                <h2>A Legacy of Words</h2>
+                <p>At Book's Hub, we believe books are not just read; they are experienced. For over two decades, we have
+                    been curators of literary luxury, providing a sanctuary for those who appreciate the tactile
+                    elegance of a well-bound book.</p>
+                <div class="counters">
+                    <div class="counter-box">
+                        <h3 class="counter" data-target="50000">0</h3>
+                        <span>Books Sold</span>
+                    </div>
+                    <div class="counter-box">
+                        <h3 class="counter" data-target="1500">0</h3>
+                        <span>Rare Editions</span>
+                    </div>
+                    <div class="counter-box">
+                        <h3 class="counter" data-target="25">0</h3>
+                        <span>Years Active</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- services section -->
+    <section id="services" class="services section-padding">
+        <div class="section-title" data-aos="fade-up">
+            <h2>Our Services</h2>
+            <p>Elevating your reading journey</p>
+        </div>
+        <div class="services-grid">
+            <div class="service-card glass" data-aos="fade-up" data-aos-delay="100">
+                <i class="fa-solid fa-book-open-reader"></i>
+                <h3>Curated Subscriptions</h3>
+                <p>Receive handpicked luxury editions delivered to your doorstep monthly.</p>
+            </div>
+            <div class="service-card glass" data-aos="fade-up" data-aos-delay="200">
+                <i class="fa-solid fa-gem"></i>
+                <h3>Rare Book Sourcing</h3>
+                <p>We locate first editions and out-of-print titles for private collectors.</p>
+            </div>
+            <div class="service-card glass" data-aos="fade-up" data-aos-delay="300">
+                <i class="fa-solid fa-mug-hot"></i>
+                <h3>Reading Lounges</h3>
+                <p>Access our exclusive VIP acoustic reading rooms with artisan coffee.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- experience -->
+    <section id="experience" class="experience section-padding">
+        <div class="section-title" data-aos="fade-up">
+            <h2>Our Journey</h2>
+            <p>Milestones of literary excellence</p>
+        </div>
+        <div class="timeline">
+            <div class="timeline-item" data-aos="slide-right">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content glass">
+                    <h3>1998</h3>
+                    <h4>The Beginning</h4>
+                    <p>Book's Hub opened its first small boutique store in Paris, focusing on classic literature.</p>
+                </div>
+            </div>
+            <div class="timeline-item" data-aos="slide-left">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content glass">
+                    <h3>2010</h3>
+                    <h4>Global Expansion</h4>
+                    <p>Launched our digital presence and started global shipping for rare collections.</p>
+                </div>
+            </div>
+            <div class="timeline-item" data-aos="slide-right">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content glass">
+                    <h3>2024</h3>
+                    <h4>Modern Luxury</h4>
+                    <p>Redefining the modern bookstore with immersive reading experiences and smart lounges.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- contact and footer -->
+    <footer id="contact" class="footer">
+        <div class="footer-container glass">
+            <div class="footer-grid">
+                <div class="footer-brand" data-aos="fade-up">
+                    <h2>Book's Hub.</h2>
+                    <p>Where modern aesthetics meet timeless literature. Join our world of sophisticated reading.</p>
+                    <div class="socials">
+                        <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="#"><i class="fa-brands fa-x-twitter"></i></a>
+                        <a href="#"><i class="fa-brands fa-pinterest"></i></a>
+                    </div>
+                </div>
+                <div class="footer-links" data-aos="fade-up" data-aos-delay="100">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#showcase">Collection</a></li>
+                        <li><a href="#about">About</a></li>
+                        <li><a href="#services">Services</a></li>
+                    </ul>
+                </div>
+                <div class="footer-newsletter" data-aos="fade-up" data-aos-delay="200">
+                    <h3>Newsletter</h3>
+                    <p>Subscribe for exclusive releases and literary news.</p>
+                    <form class="newsletter-form">
+                        <input type="email" placeholder="Enter your email" required>
+                        <button type="submit" class="btn-buy"><i class="fa-solid fa-paper-plane"></i></button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!--scripts -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/swiper@10/swiper-bundle.min.js"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>
